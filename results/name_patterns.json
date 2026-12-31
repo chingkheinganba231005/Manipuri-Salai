@@ -1,0 +1,62 @@
+{
+ "grouped_bacc": 0.20980907507288146,
+ "null_max": 0.17034791130503882,
+ "top": [
+  {
+   "ending": "-lakpam/-rakpam (keeper/controller of)",
+   "salai": "Mangang",
+   "obs": 19,
+   "exp": 8.026634382566586,
+   "z": 4.733584222161475,
+   "p": 0.00425
+  },
+  {
+   "ending": "-jam",
+   "salai": "Moirang",
+   "obs": 23,
+   "exp": 11.983050847457626,
+   "z": 3.618453519434978,
+   "p": 0.0615
+  },
+  {
+   "ending": "-them",
+   "salai": "Angom",
+   "obs": 7,
+   "exp": 2.276029055690073,
+   "z": 3.3672495430668694,
+   "p": 0.10525
+  },
+  {
+   "ending": "-jam",
+   "salai": "Mangang",
+   "obs": 18,
+   "exp": 31.180387409200968,
+   "z": -3.030263621058906,
+   "p": 0.248
+  },
+  {
+   "ending": "-sangbam",
+   "salai": "Mangang",
+   "obs": 12,
+   "exp": 6.174334140435835,
+   "z": 2.85459814509294,
+   "p": 0.3305
+  },
+  {
+   "ending": "other",
+   "salai": "Khuman",
+   "obs": 67,
+   "exp": 51.7772397094431,
+   "z": 2.8386578768367543,
+   "p": 0.337
+  },
+  {
+   "ending": "-lakpam/-rakpam (keeper/controller of)",
+   "salai": "Khuman",
+   "obs": 0,
+   "exp": 5.539951573849879,
+   "z": -2.6960712156766187,
+   "p": 0.42825
+  }
+ ]
+}

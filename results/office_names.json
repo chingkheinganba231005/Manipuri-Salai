@@ -1,0 +1,34 @@
+[
+ {
+  "tag": "all printed entries",
+  "N": 837,
+  "K": 26,
+  "k": 19,
+  "exp": 7.95221027479092,
+  "p": 7.174775386815934e-06
+ },
+ {
+  "tag": "drop uncertain readings",
+  "N": 690,
+  "K": 22,
+  "k": 17,
+  "exp": 7.3652173913043475,
+  "p": 2.456545710987084e-05
+ },
+ {
+  "tag": "collapse look-alike variants within a clan",
+  "N": 710,
+  "K": 22,
+  "k": 15,
+  "exp": 6.723943661971831,
+  "p": 0.0002473679707786521
+ },
+ {
+  "tag": "also excluding Moirang (its own kingdom)",
+  "N": 524,
+  "K": 15,
+  "k": 13,
+  "exp": 5.5820610687022905,
+  "p": 9.535046434639747e-05
+ }
+]

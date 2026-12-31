@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yek check</title>
+<meta name="claude:search" content="Yek check: type two Manipuri (Meitei) yumnaks and see which of the seven yek salais each belongs to in a 772-name register, whether the pair shares a yek, and what to ask elders about the mother's side. Below it are charts on surnames, clans and marriage rules in Manipur. Magenta page with a phanek-style temple border. A clan and surname lookup, kinship checker.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&family=Noto+Sans+Meetei+Mayek:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0912);--ink:light-dark(#22080f,#fdeaf1);--soft:light-dark(#6d4653,#d3a9b9);--field:light-dark(#a30d4c,#6f0934);--pale:light-dark(#fde6ee,#2c0f1d);--dark:light-dark(#24070f,#0e0307);--line:light-dark(#efc9d6,#50243a);--mark:light-dark(#a30d4c,#f0689c);--rest:light-dark(#dba9bb,#74415a);--gold:#ffc933}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Anek Latin","Noto Sans Meetei Mayek",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:750;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(32px,5vw,50px);font-stretch:88%}h2{font-size:clamp(29px,4vw,42px);font-stretch:90%;max-width:20em}h3{font-size:19px;line-height:1.2}
+p{margin:0;max-width:66ch}small,.small{font-size:14px;line-height:1.45}
+.band{padding:clamp(34px,5vw,68px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.field{background:var(--field);color:#fff}.pale{background:var(--pale)}.dark{background:var(--dark);color:#fdeaf1;--soft:#d9b0c0;--ink:#fdeaf1;--line:#5a2438}
+.weave{height:26px;background:var(--gold);-webkit-mask:var(--w) 0 0/26px 26px repeat-x;mask:var(--w) 0 0/26px 26px repeat-x;--w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M0 26V23H2V18H5V13H8V8H11V0H15V8H18V13H21V18H24V23H26V26Z'/%3E%3C/svg%3E")}
+.top{background:var(--field)}
+label{display:block;font-weight:650;font-size:16px}
+input,select{width:100%;height:46px;font:inherit;font-size:17px;border:0;border-radius:6px;padding:0 12px;background:#fff;color:#22080f}
+input::placeholder{color:#8d6472}select{height:44px;font-size:16px;background:#fbdbe6}
+button{font:inherit;font-size:15px;font-weight:600;min-height:44px;border:0;border-radius:6px;padding:4px 14px;cursor:pointer;background:var(--gold);color:#22080f}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tool{display:grid;gap:22px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px clamp(12px,4vw,56px)}
+.who{display:grid;grid-template-rows:subgrid;grid-row:span 8;align-content:start}.got{font-size:15px;line-height:1.35;}.got b{font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{background:#ffffff26;color:#fff;font-size:14px;padding:4px 10px}
+#graph{display:block;width:100%;height:362px;margin-top:14px}#graph text{font-family:inherit}
+.out{background:var(--bg);color:var(--ink);border-radius:8px;padding:clamp(18px,3vw,28px);display:grid;gap:16px;align-content:start}
+.verdict{display:flex;gap:14px;align-items:flex-start}.verdict i{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 27px/1 "Anek Latin",sans-serif;background:var(--gold);color:#22080f}.verdict.same i{background:#22080f;color:#fff}.verdict.diff i{background:var(--mark);color:var(--bg)}
+.verdict h2{font-size:clamp(25px,3vw,33px)}.verdict p{margin-top:6px}
+.checks{list-style:none;margin:0;padding:0}.checks li{border-top:1px solid var(--line);padding:11px 0}.checks b{display:block}.checks span{color:var(--soft);font-size:14px}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.box{background:var(--pale);border-radius:6px;padding:14px 16px}.box ul{margin:8px 0 12px;padding-left:20px}.box li{margin:4px 0}
+.two{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr);margin-top:26px;align-items:start}
+.lead{font-size:18px;margin-top:14px}.note{color:var(--soft);font-size:14.5px;margin-top:14px}
+.big{font-size:clamp(64px,10vw,112px);font-weight:800;line-height:.9;font-stretch:80%;color:var(--mark)}.dark .big{color:var(--gold)}
+.m{width:100%;border-collapse:collapse;font-size:15px}.m th{font-weight:600;text-align:left;padding:5px 4px 5px 0;white-space:nowrap}.m thead th{font-size:13px;color:var(--soft);height:92px;vertical-align:bottom;padding:0}.m thead th span{writing-mode:vertical-rl;transform:rotate(180deg);display:block;margin:auto}.m td{text-align:center;padding:0;border-top:1px solid var(--line)}.m tbody th{border-top:1px solid var(--line)}
+.dot{display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--mark)}.no{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--line)}
+.bars{display:grid;gap:12px}.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center}.bar>span{grid-column:1/-1;font-weight:600;line-height:1.25}.tr{height:16px;position:relative}.tr div{height:100%;background:var(--rest);border-radius:0 4px 4px 0;min-width:2px}.bar.on .tr div{background:var(--mark)}.tr u{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--ink)}.bar em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums;min-width:4.4em}
+.kin{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:10px;margin:26px 0 8px}.kin div{background:var(--field);color:#fff;border-radius:8px;padding:16px;display:grid;gap:8px;align-content:start}.kin .miss{background:var(--gold);color:#22080f}
+.cols{display:flex;align-items:flex-end;gap:2%;height:230px;border-bottom:1px solid var(--ink)}.cols div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-weight:700}.cols i{display:block;background:var(--rest);border-radius:4px 4px 0 0;min-height:2px}.cols .on i{background:var(--mark)}.xl{display:flex;gap:2%;font-size:14px;line-height:1.2;text-align:center;color:var(--soft);margin-top:6px}.xl div{flex:1}
+#net{display:block;width:100%;height:auto;aspect-ratio:1/.86;max-height:600px}#net g[tabindex]{cursor:pointer}
+a{color:inherit;text-underline-offset:3px}.src li{margin:7px 0}
+.scroll{overflow-x:auto}
+.data{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}.data th,.data td{text-align:right;padding:5px 8px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.data th:first-child,.data td:first-child{text-align:left}
+@media(min-width:900px){#graph{height:500px}.tool{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:40px}.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style></head><body>
+<div class="band field"><div class="in">
+<h1>Which yek is your yumnak?</h1>
+<p style="margin-top:10px">Type two yumnaks to see where a 2000 register of 772 names places them among the seven yek salais. Nothing you type is sent anywhere.</p>
+<div class="tool">
+<div>
+<div class="pair" id="pair"></div>
+<svg id="graph" role="img" aria-label="Lines from each yumnak to the yeks it is listed under"></svg>
+</div>
+<div class="out"><div id="res" aria-live="polite"></div>
+<p class="small" style="color:var(--soft)">For information only. It reads one book, by surname. Your sagei’s elders decide.</p></div>
+</div></div></div>
+<div class="top"><div class="weave" style="background:var(--bg)"></div></div>
+
+<section class="band"><div class="in"><h2>One yumnak in five sits in more than one yek</h2>
+<div class="two"><div><div class="big" id="n155">155</div>
+<p class="lead">of 772 names are listed under two yeks or more. Chongtham appears under six. For these families, the surname alone cannot say who shares a yek.</p>
+<p class="lead">It works the other way too. Pick two different names at random and there is a 28% chance that they share a listed yek.</p>
+<p class="note">An older book, <i>Meetei Law and Usage</i>, counted 134 such names from a 1982 register. It lists Konsam under the same five yeks found here.</p></div>
+<div><div class="scroll"><table class="m" id="multi"></table></div><p class="note">The 13 names listed under four yeks or more. A dot means the register places the name there, in that yek’s own roll or in its lists of yumnaks that crossed over.</p></div></div></div></section>
+
+<section class="band pale"><div class="in"><h2>The yek rule stops only one kind of first cousin in four</h2>
+<p class="lead">Yek passes through fathers, so it cannot see most relatives on the mother’s side. That is the gap the older rules were filling. Seen from the man’s side, the four kinds are:</p>
+<div class="kin" id="four"></div>
+<div class="two"><div><h3>Couples who are first cousins or closer, per 1,000</h3><div class="bars" id="kin" style="margin-top:16px"></div></div>
+<div><h3>People still open to marry, out of 100</h3><div class="bars" id="open" style="margin-top:16px"></div></div></div>
+<p class="note">The bars are simulated: 400 people per generation, 12 generations, 24 runs, partners picked at random within the rules. In real life people avoid cousins they know, so true rates are likely lower. Hodson recorded the mother’s-yek rule in 1908, for men only, and many families no longer keep it. Some sources add ee-mungnaba, a ban on blood kin counted over three generations, which may also cover the last two cousins. The bans Hodson recorded between certain yeks did not lower cousin marriage (19 per 1,000).</p></div></section>
+
+<section class="band"><div class="in"><h2>Five generations back, most families likely hold all seven yeks</h2>
+<div class="two"><div><div class="big">82%</div><p class="lead">of simulated families have all seven yeks among their 32 great-great-great-grandparents. One generation further back it is 98%.</p><p class="lead">Your yek comes down one line, from father to child. Every marriage outside the yek brings another one in.</p>
+<p class="note">Simulated, using the size of each yek’s roll as its share of the population. It assumes families married across the whole valley and that no ancestor appears twice. Villages that married locally would take longer.</p></div>
+<div><h3>Families with all seven yeks among ancestors, by generations back</h3><div style="margin-top:18px" class="cols" id="anc"></div><div class="xl" id="ancx"></div></div></div></div></section>
+
+<section class="band dark"><div class="in"><h2>Angom and Moirang are where crossing names arrive</h2>
+<div class="two"><div><svg id="net" role="img" aria-label="Network of yumnaks crossing between the seven yeks"></svg></div>
+<div><p class="lead" style="margin-top:0">The register lists 209 cases of a yumnak from one yek also entering another. Nearly half (97) go to Angom or Moirang. Most come from Mangang and Khuman (124).</p>
+<p id="nodeinfo" class="lead" style="min-height:4.6em"></p>
+<p class="note">Arrows show net crossings of six or more; thicker means more. Circle size follows the number of names in each yek. Tap a yek for its totals.</p>
+<p class="note">The pattern is far stronger than chance (p&nbsp;=&nbsp;0.00005). Part of it follows the order in which the book lists the yeks, though the difference between yeks holds after correcting for that. It is one author’s account and says nothing about rank or who came first.</p>
+<details><summary>Show the table</summary><div class="scroll"><table class="data" id="flow"></table></div></details></div></div></div></section>
+
+<section class="band"><div class="in"><h2>Some yumnaks still carry an old job title</h2>
+<div class="two"><div><p class="lead" style="margin-top:0">Names ending in <b>-lakpam</b> or <b>-rakpam</b> mean someone who controlled something. Keithellakpam controlled the market. Khundrakpam controlled a village.</p>
+<p class="lead">Of the 26 such names in the register, 19 are in Mangang, the yek of the ruling Ningthouja line. Its size alone would predict 8. Five more are in Moirang, which was once a kingdom of its own.</p>
+<p class="note">Chance of a cluster this strong after correcting for the 70 patterns tested: 0.4%. Meanings from Yumnam Aboy Singh (2013). I found no earlier count of this, but my search was not exhaustive.</p></div>
+<div><h3>-lakpam and -rakpam names in each yek</h3><div class="bars" id="job" style="margin-top:16px"></div><p class="note">The upright line marks what the yek’s size alone would predict.</p></div></div></div></section>
+
+<section class="band pale"><div class="in"><h2>Public records show the rule at work, and AI can’t replace your elders</h2>
+<div class="two"><div><h3>Marriages found in 3,600 public documents</h3><div class="bars" id="mar" style="margin-top:16px"></div>
+<p class="note">A married woman’s formal name, “X Ningol Y Ongbi”, records both families. A program found 220 such marriages in gazettes and books, 178 with both yumnaks in the register. Couples share a listed yek less often than random pairing would give (p&nbsp;=&nbsp;0.005). For the 68 where each surname has a single yek, it is 11 against 17 expected, a borderline result (p between 0.04 and 0.06). Only yek-level totals are published, never surnames.</p></div>
+<div><h3>Guessing a yek from the spelling of a yumnak</h3><div class="bars" id="ai" style="margin-top:16px"></div>
+<p class="note">Averaged over the seven yeks, for names with no look-alike in training. The spelling carries a faint trace of the yek, but the model is wrong about four times in five. A neural network does help with spelling. One runs inside the search above, and on 49 misspellings collected from scanned documents the right name was always in its top five (plain letter matching managed 47).</p></div></div></div></section>
+
+<section class="band"><div class="in"><h2>What this rests on, and where it is weak</h2>
+<div class="two"><div><p>The register was read from page scans of a Bengali-script book, and 147 of its 837 entries are uncertain readings. The passages on which yeks may marry were also read by machine and need a Meiteilon speaker to confirm. Other registers place some families differently.</p><p style="margin-top:12px">If your family’s yek is different here, the family is right. Pick your yek in the search above and it will give you a correction note to copy.</p></div>
+<ul class="src small" style="margin:0;padding-left:18px">
+<li>N. Monihar, <a href="https://archive.org/details/in.ernet.dli.2015.467297">Sagei Salai Apoklon</a> (2000), the register</li>
+<li><a href="https://archive.org/details/in.ernet.dli.2015.461292">Meetei Law and Usage</a>, prohibited degrees of marriage</li>
+<li>T. C. Hodson, <a href="https://archive.org/details/in.ernet.dli.2015.39851">The Meitheis</a> (1908)</li>
+<li>Yumnam Aboy Singh, <a href="http://www.languageinindia.com/oct2013/aboymeiteisurnames.pdf">Compounding in Meetei Surnames</a> (2013)</li>
+<li><a href="https://journals.dbuniversity.ac.in/ojs/index.php/jneic/article/download/609/584">Journal of North East India Studies article</a> (2019), and <a href="https://www.imphaltimes.com/articles/marriage-it-s-rules-and-practices-in-meitei-society/amp/">Imphal Times on marriage rules</a></li>
+<li>Meetei Mayek yek names from <a href="https://en.wikipedia.org/wiki/Yek_Salai">Wikipedia</a></li></ul></div></div></section>
+<div class="field"><div class="weave" style="background:var(--bg);transform:scaleY(-1)"></div><div style="height:40px"></div></div>
+
+<script src="data.js"></script><script src="logic.js"></script>
+<script>{
+const $=i=>document.getElementById(i),L=YekLogic,C=L.create(YEK),Y=L.YEKS,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// ---- tool
+$('pair').innerHTML=[['a','First yumnak','Konsam'],['b','Second yumnak','Laishram']].map(([k,t,v])=>`<div class="who"><label for="${k}">${t}</label><input id="${k}" value="${v}" autocomplete="off" autocapitalize="words" spellcheck="false"><div class="got" id="${k}got"></div><div class="chips" id="${k}near"></div>
+<label for="${k}yek" class="small">Yek, if the family knows it</label><select id="${k}yek"><option value="-1">Not sure</option>${Y.map((y,i)=>`<option value="${i}">${y}</option>`).join('')}</select>
+<label for="${k}mum" class="small">Mother’s birth yumnak (optional)</label><input id="${k}mum" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Her ningol name"></div>`).join('');
+let now=null;
+const said=r=>({empty:'Type a yumnak',exact:'',alias:`Read as <b>${esc(r.name)}</b>. `,close:`Closest match: <b>${esc(r.name)}</b>. `,bamon:'A Meitei Bamon yumnak, outside the seven yeks.',royal:'The royal Ningthouja line, in Mangang.',none:'Not in this register. Close spellings, which may be other families:'})[r.kind];
+function side(k){
+  const r=C.look($(k).value),m=C.look($(k+'mum').value),yek=+$(k+'yek').value,n=L.bits(r.all||0),mean=L.MEANING[L.clean(r.name)];
+  let t=said(r);if(n.length&&r.kind!=='royal')t+=`Listed under ${n.length===1?L.list(r.all):n.length+' yeks'}.`;
+  if(mean)t+=` The name is said to mean someone who ${mean}.`;
+  if(r.unsure)t+=' The scan is hard to read here.';
+  const tw=C.twins(r).filter(x=>r.kind!=='empty');if(tw.length)t+=` Similar spelling elsewhere: ${tw.map(x=>`${esc(x.name)} (${L.list(x.all)})`).slice(0,2).join(', ')}.`;
+  $(k+'got').innerHTML=t;
+  $(k+'near').innerHTML=(r.kind==='none'||r.kind==='close')?r.near.slice(0,3).map(x=>`<button type="button" data-k="${k}" data-n="${esc(x.name)}">${esc(x.name)}</button>`).join(''):'';
+  return{r,yek,mum:m.kind==='empty'?null:m};
+}
+function fix(p){return p.yek>=0&&p.r.all&&!(p.r.all>>p.yek&1)?`<div class="box"><b>${esc(p.r.name)} in ${Y[p.yek]} is not in this register.</b><p class="small">Families know best. Copy this note and send it to the project.</p><p style="margin-top:8px"><button type="button" data-copy="Yek check correction. Yumnak: ${esc(p.r.name)}. Register says: ${L.list(p.r.all)}. Our family says: ${Y[p.yek]}. Village or leikai: ">Copy correction note</button></p></div>`:''}
+function run(){
+  const a=side('a'),b=side('b'),j=L.judge(a,b);now={a,b,j};
+  const ic={same:'×',ask:'?',diff:'≠',outside:'–',unknown:'…'}[j.level];
+  $('res').innerHTML=`<div class="verdict ${j.level}"><i aria-hidden="true">${ic}</i><div><h2>${esc(j.title)}</h2><p>${esc(j.text)}</p></div></div>
+  <ul class="checks" style="margin-top:16px">${j.level==='same'?'':j.checks.map(c=>`<li><b>${esc(c[1])}</b>${esc(c[2])}<br><span>${esc(c[3].join(', '))}</span></li>`).join('')}</ul>${fix(a)}${fix(b)}
+  ${j.level==='same'?'':`<div class="box" style="margin-top:10px"><b>Ask your elders</b><ul>${j.ask.map(q=>`<li>${esc(q)}</li>`).join('')}</ul><button type="button" data-copy="${esc(j.ask.map(q=>'• '+q).join('\n'))}">Copy questions</button></div>`}`;
+  graph();
+}
+function graph(){
+  if(!now)return;const s=$('graph'),W=s.clientWidth,pw=Math.min(210,W*.54),x0=(W-pw)/2,big=s.clientHeight>400,rh=big?62:43,top=big?56:48,{A,B}=now.j;let o='';
+  const nm=k=>esc((now[k].r.name||$(k).value||'').slice(0,18));
+  Y.forEach((y,i)=>{const cy=top+i*rh+18,ia=A>>i&1,ib=B>>i&1,both=ia&&ib;
+    const cv=(x1,x2,side)=>`<path d="M${x1} 28C${x1} ${cy*.75} ${side<0?x0-W*.1:x0+pw+W*.1} ${cy} ${x2} ${cy}" fill="none" stroke="${both?'#ffc933':'#fff'}" stroke-width="${both?4:2.5}" stroke-linecap="round"/>`;
+    if(ia)o+=cv(16,x0,-1);if(ib)o+=cv(W-16,x0+pw,1);
+    o+=`<rect x="${x0}" y="${cy-(big?22:17)}" width="${pw}" height="${big?44:34}" rx="6" fill="${both?'#ffc933':ia||ib?'#fff':'#ffffff1f'}"/><text x="${W/2}" y="${cy+6}" text-anchor="middle" font-size="${big?18:16}" font-weight="${ia||ib?700:500}" fill="${ia||ib?'#22080f':'#fff'}">${y}${i<5||W>560?`<tspan dx="8" font-size="14" font-weight="400">${i<6?L.MAYEK[i]:''}</tspan>`:''}</text>`});
+  s.innerHTML=`<circle cx="16" cy="24" r="6" fill="#fff"/><circle cx="${W-16}" cy="24" r="6" fill="#fff"/><text x="30" y="30" font-size="17" font-weight="700" fill="#fff">${nm('a')}</text><text x="${W-30}" y="30" text-anchor="end" font-size="17" font-weight="700" fill="#fff">${nm('b')}</text>`+o;
+}
+for(const k of['a','b'])for(const x of['','mum','yek'])$(k+x).addEventListener(x==='yek'?'change':'input',()=>{if(!x)$(k+'yek').value='-1';run()});
+$('a').addEventListener('focus',e=>e.target.select());$('b').addEventListener('focus',e=>e.target.select());
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.n){$(b.dataset.k).value=b.dataset.n;$(b.dataset.k+'yek').value='-1';run()}
+  if(b.dataset.copy){const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch{b.textContent='Copy blocked. Select the text instead'}setTimeout(()=>b.textContent=t,1800)}});
+run();const ro=new ResizeObserver(graph);ro.observe($('graph'));document.fonts&&document.fonts.ready.then(graph);
+// ---- findings
+const cnt=m=>L.bits(m).length,multi=YEK.names.filter(n=>cnt(n[1]|n[2])>=4).sort((p,q)=>cnt(q[1]|q[2])-cnt(p[1]|p[2])||p[0].localeCompare(q[0]));
+$('n155').textContent=YEK.names.filter(n=>cnt(n[1]|n[2])>1).length;
+$('multi').innerHTML=`<thead><tr><th></th>${Y.map(y=>`<th scope="col"><span>${y}</span></th>`).join('')}</tr></thead><tbody>${multi.map(n=>`<tr><th scope="row">${n[0]}</th>${Y.map((y,i)=>(n[1]|n[2])>>i&1?`<td title="${n[0]}: ${y}"><span class="dot"></span></td>`:`<td><span class="no"></span></td>`).join('')}</tr>`).join('')}</tbody>`;
+const bars=(id,rows,max,unit='')=>$(id).innerHTML=rows.map(([t,v,on,exp,lab])=>`<div class="bar ${on?'on':''}" title="${t}: ${lab||v+unit}${exp!=null?`, ${exp} expected`:''}"><span>${t}</span><div class="tr"><div style="width:${v/max*100}%"></div>${exp!=null?`<u style="left:${exp/max*100}%"></u>`:''}</div><em>${lab||v+unit}</em></div>`).join('');
+bars('kin',[['No rule except siblings',20.1],['Yek',18,0,null,'18.0'],['Yek and mungnaba',12.4],['Those two and the man’s mother’s yek',7.2],['Those two and both mothers’ yeks',0,1]],22);
+bars('open',[['No rule except siblings',99.5],['Yek',79.1],['Yek and mungnaba',77.8],['Those two and the man’s mother’s yek',61.4],['Those two and both mothers’ yeks',49.2,1]],100);
+$('four').innerHTML=[['Father’s brother’s child','Always in your own yek','Yek rule',1],['Mother’s sister’s child','Yek depends on whom your aunt married','Mungnaba',1],['Mother’s brother’s child','Always in your mother’s yek','Mother’s-yek rule (Hodson, 1908)',1],['Father’s sister’s child','Their mother was born in your yek','Missed, unless both mothers’ yeks count',0]].map(([t,w,r,k])=>`<div class="${k?'':'miss'}"><h3>${t}</h3><p class="small">${w}</p><p><b>${k?'Stopped by':'Gap'}</b><br>${r}</p></div>`).join('');
+const an=[0,0,1.9,35,82,98,100];$('anc').innerHTML=an.map((v,i)=>`<div class="${i===4?'on':''}" title="${i+1} generations back: ${v}%"><span>${v===1.9?'2%':v+'%'}</span><i style="height:${v*.86}%"></i></div>`).join('');$('ancx').innerHTML=an.map((v,i)=>`<div>${i+1}<br>${2**(i+1)} people</div>`).join('');
+bars('job',[['Mangang',19,1,8],['Moirang',5,0,3.1],['Angom',1,0,3],['Chenglei',1,0,1.9],['Khuman',0,0,5.5],['Luwang',0,0,3.3],['Khaba-Nganba',0,0,1.3]],20);
+bars('mar',[['Couples sharing a listed yek, found',36.5,1,null,'65 of 178'],['Expected if couples were random',44.8,0,null,'80 of 178']],50);
+bars('ai',[['Best model',21,1,null,'21% right'],['Pure chance',14.3,0,null,'14% right']],50);
+// ---- crossing network
+const M=[[0,13,11,19,11,3,10],[2,0,4,6,7,4,4],[7,6,0,16,15,6,7],[0,0,1,0,7,3,3],[1,0,3,1,0,3,0],[0,7,2,2,1,0,5],[0,0,4,10,2,3,0]],sum=a=>a.reduce((x,y)=>x+y,0),outN=M.map(sum),inN=Y.map((_,j)=>sum(M.map(r=>r[j])));
+$('flow').innerHTML=`<tr><th>From \\ to</th>${Y.map(y=>`<th>${y.slice(0,5)}</th>`).join('')}<th>Out</th></tr>`+M.map((r,i)=>`<tr><td>${Y[i]}</td>${r.map((v,j)=>`<td>${i===j?'':v}</td>`).join('')}<td><b>${outN[i]}</b></td></tr>`).join('')+`<tr><td><b>In</b></td>${inN.map(v=>`<td><b>${v}</b></td>`).join('')}<td><b>${sum(outN)}</b></td></tr>`;
+let pick=3;const at={0:[150,130],2:[450,130],1:[62,300],5:[300,70],6:[538,300],3:[185,430],4:[415,430]},R=i=>16+Math.sqrt(YEK.size[i])*1.6;
+function net(){
+  let o='<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>',lab='';
+  for(let i=0;i<7;i++)for(let j=0;j<7;j++){const d=M[i][j]-M[j][i];if(d<6)continue;const[x1,y1]=at[i],[x2,y2]=at[j],D=Math.hypot(x2-x1,y2-y1),ux=(x2-x1)/D,uy=(y2-y1)/D,k=D*.12,mx=(x1+x2)/2-uy*k,my=(y1+y2)/2+ux*k,s=R(i)+3,e=R(j)+9,a1=Math.atan2(my-y1,mx-x1),a2=Math.atan2(my-y2,mx-x2),on=i===pick||j===pick;
+    o+=`<path d="M${x1+Math.cos(a1)*s} ${y1+Math.sin(a1)*s}Q${mx} ${my} ${x2+Math.cos(a2)*e} ${y2+Math.sin(a2)*e}" fill="none" stroke="${on?'#ffc933':'#a1627c'}" stroke-width="${1+d*.38}" marker-end="url(#ah)"><title>${Y[i]} to ${Y[j]}: ${M[i][j]}, the other way ${M[j][i]}</title></path>`}
+  Y.forEach((y,i)=>{const[x,yy]=at[i];o+=`<g tabindex="0" role="button" aria-label="${y}: ${outN[i]} out, ${inN[i]} in" data-i="${i}"><circle cx="${x}" cy="${yy}" r="${R(i)}" fill="${i===pick?'#ffc933':'#fdeaf1'}" stroke="#24070f" stroke-width="3"/><text x="${x}" y="${i===0||i===2||i===5?yy-R(i)-12:yy+R(i)+24}" text-anchor="middle" font-size="20" font-weight="700" fill="#fdeaf1" stroke="var(--dark)" stroke-width="9" paint-order="stroke">${y}</text></g>`});
+  $('net').setAttribute('viewBox','0 0 600 516');$('net').innerHTML=o;
+  $('nodeinfo').innerHTML=`<b style="color:#ffc933">${Y[pick]}</b>: ${inN[pick]} names came in and ${outN[pick]} went out. The largest source is ${Y[M.map(r=>r[pick]).indexOf(Math.max(...M.map(r=>r[pick])))]} (${Math.max(...M.map(r=>r[pick]))}).`;
+}
+net();for(const ev of['click','keydown'])$('net').addEventListener(ev,e=>{const g=e.target.closest('g[data-i]');if(!g||(ev==='keydown'&&!/^(Enter| )$/.test(e.key)))return;e.preventDefault();pick=+g.dataset.i;net();if(ev==='keydown')$('net').querySelector(`g[data-i="${pick}"]`).focus()});
+// keep typed values across a page update
+const h=self.claude&&self.claude.hot,F=['a','ayek','amum','b','byek','bmum'];if(h){h.snapshot(()=>({v:F.map(i=>$(i).value)}));const st=d=>{if(d&&d.v){d.v.forEach((v,n)=>$(F[n]).value=v);run()}};h.ready?h.ready(st):st(h.data)}
+}</script></body></html>

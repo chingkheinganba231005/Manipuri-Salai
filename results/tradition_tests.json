@@ -1,0 +1,48 @@
+{
+ "size-only null": {
+  "tradition_affinity": 1.3835459363740692,
+  "rank": 8,
+  "n_partitions": 70,
+  "p_tradition": 0.11428571428571428,
+  "ban_affinity": 1.0646426489979497,
+  "p_ban": 0.5270037839697282,
+  "best": [
+   [
+    "Mangang"
+   ],
+   [
+    "Khuman",
+    "Angom",
+    "Moirang"
+   ],
+   [
+    "Luwang",
+    "KhabaNganba",
+    "Chenglei"
+   ]
+  ]
+ },
+ "in/out-degree null": {
+  "tradition_affinity": 1.1413537691427054,
+  "rank": 8,
+  "n_partitions": 70,
+  "p_tradition": 0.11428571428571428,
+  "ban_affinity": 0.8536521148583749,
+  "p_ban": 0.7262764755024816,
+  "best": [
+   [
+    "Mangang"
+   ],
+   [
+    "Khuman",
+    "Angom",
+    "Moirang"
+   ],
+   [
+    "Luwang",
+    "KhabaNganba",
+    "Chenglei"
+   ]
+  ]
+ }
+}

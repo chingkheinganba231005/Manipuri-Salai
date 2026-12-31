@@ -1,0 +1,89 @@
+# Transcription of N. Monihar / Leihou Nunghou Shangland, "Sagei Salai Apoklon" (2000), pp. 2-27.
+# Scan: https://archive.org/details/in.ernet.dli.2015.467297   Names appear in printed order (entry no. = position).
+# Romanised from Bengali-script Meiteilon. "?" = reading uncertain in the scan (worn type; ba/ra/wa and kha/tha are easily confused).
+@Mangang 256
+Aheibam, Athengbam?, Achuram, Atom, Ahanthem, Akhom, Ayekpam, Ikwanthem?, Ikhoisangbam, Irom, Iromsinam, Irengbam, Ikapam?, Irungbam, Isenbam, Ipusangbam, Urikhinbam, Urikkhinbam, Uripam, Usham, Kaisam, Kangabam, Kangasangbam, Kambam?
+Kanghujam, Kayenpaibam, Keithellakpam, Keithel Paltabam, Keirensangbam, Keisam, Konsam, Kongacham, Kongpam, Kongbajam, Kongabam, Konuhaobam?, Kangsenbam, Khanam, Khamlangsangbam?, Khangjapam, Khuriyenbam, Khunjahunbam, Khundom, Khundrakpam, Khongnam, Khoidongbam, Khoisnam, Khoinujam, Khoirom
+Khunjam, Khumanlambam, Khumanchayapam?, Khurailakpam, Khwairakpam, Khumankeirakpam, Ngangom, Ngangam, Ngathem, Ngariyanbam, Ngangkharungbam?, Ngangom Yumdangbam, Chanambam, Chaningsenbam, Charaimayum, Chaninghanbam, Chakamayum, Chanam, Channabam, Chanjanbam, Charoibam, Chingkham, Chirom, Chonjonbam, Choribam
+Chongtham Ningthoujam, Tangijam, Taimacham, Taibungjam, Tayujam, Tayenjam, Toibisam?, Tonbam, Tonambam, Tensubam, Takhellambam, Thanggangsabam, Thingnam, Thingyam, Thengkapam?, Thonggabam, Thonggratabam?, Thoudam, Thongram, Thanggasabam, Naodam, Natham, Nandeibam, Nakambam, Naorem, Namoijam
+Naokonsangbam, Namoirakpam, Nameirakpam, Nahakpam, Nongmaijam, Ningthoujam, Nongthombam, Nongmeikapam, Noulam, Nayanglambamutum?, Numitleisangbam, Puthem, Punam, Paonam, Paupam, Pebam, Pounam, Petimayum?, Phamdom, Phairembam, Phajoubam, Phijam, Phuritsabam, Philem, Phelem, Phourungbam?
+Phijiphibam, Mayanglambam, Moicham, Moirangningthoumayum, Mutum, Moirunglokpam?, Mairenbam, Yangambam, Yangnuyebam?, Yangoubam, Yangouyebam, Yengkhom, Yaiskullakpam, Yenpokpam, Yelam, Yelwam?, Yumkhaibam, Yumnam, Yangouyeibam, Yensebam, Yenkokpam, Yangjrakpam?, Yumnam Komsam, Leimleirakpam
+Laikangbam, Laichanbam, Langpoklakpam, Laitam, Laishram, Laisangbam, Langtem, Lantham, Liunungbam?, Leinungbam?, Leichonbam, Leimasangbam, Leimapokpam, Leiyungshungbam?, Lukram, Leisangbam, Leimram, Loitam, Loitongbam, Lourangbam, Loukrakpam, Lourembam, Louriyam, Lembam
+Lourungbam, Loushambam, Leisongbam, Waikhom, Wangkheirakpam, Wangkheimayum, Wairakpam, Wangkheiphamdongbam, Wangkheilourungbam, Wangkharakpam, Wareppam, Wairom, Warembam, Warepam, Sanasam, Sanabam, Samsinbam, Sagolshem, Sagolhanjabam, Sangaisem, Sanglem, Sanglelmayum, Sanggaisenbam, Saikhom, Sapam, Sairem
+Sanoujam, Sangthokpam, Sarungbam, Sanashabam, Sanawaibam, Singkham, Singkhram, Singkhangbam, Singkhubam, Sinam, Singam, Singgam, Seram, Soram, Sorensangbam, Soibam, Sougrakpam, Sukham, Saokpam, Senjam, Huidrom, Huirongbam, Huiyongbam, Huirem, Heisnam, Heirithabam?
+Heirangleishangbam?, Hirom, Heirangkhongjam, Hakwanthem, Hayingthem, Haokhom, Haodeijam, Hiram, Hemnam, Hodam, Hodamngatham, Heirangthokcham, Hicham, Heirom, Ipumsangbam
+Leichoibam, Loitongbam, Chomjambam?, Khurai, Cherom, Phicham, Laitonjam, Leimarokpam, Suirem?, Warellambam, Sanagaisem, Hiringthem, Houriyam, Sanarokpam, Sanglenbam
+@Luwang 105
+Achoibam, Arambam, Asangbam, Asangwangbam, Arekpam, Athokpam, Abujam, Arubam, Achoibam, Ingambam, Icham, Urikkhinbam, Urepkhinbam, Usham, Kongpacham, Kambongmayum
+Koijam, Khoiram, Khoknam, Khumukcham, Khujamayum, Khugam, Nganglom, Ngoubam, Ngangom, Ngangbam, Chongtham, Chinggangbam, Chingjabam, Takhellambam, Tinbijam, Toijam
+Toibijam, Toumom, Tourem, Thamangcham?, Thanangcham?, Thamangbam?, Thangjam, Thangjam Soram, Thaoroijam, Thauteijam, Thangjam Khumukcham, Thiyam, Thounaojam, Thoudaijam, Naoroibam, Nahakpam, Nanabam, Naoroijam, Nambam, Ningchitpam, Ningngachikpam?, Nongpokpam, Nongthombam, Pungkraijam?, Phamphibam?, Phamphihanbam?
+Phammihanbam?, Pheiroijam, Mayengbam, Maisnam, Meitram, Yangkampam, Yangkokpam, Yangambam, Yendrembam, Yoirelbam?, Yumlembam, Yelangbam, Lairenjam, Lairongjam, Laisom, Lakpamsabam, Leirongjam, Lorengbam, Loukhambam, Loupam, Lusangbam, Luwangshangbam, Laikangbam, Laikhonglembam?, Waikhom, Wahengbam
+Wakonthem, Wanglelbam, Wanglempam, Salam, Samballam?, Sakakpam?, Senjam, Sembangsam?, Soram, Souram, Selam
+Haorongbam, Hingkhangbam, Haikham, Hijam, Hinaosabam, Heikam, Heikham, Heigam?, Haorongbam, Huirongbam
+@Khuman 176
+Ahongshangbam, Akangjam, Akham, Amakcham, Ayam, Aphram, Asem, Ngaikheibam, Aseihanbam?, Ahaibam, Tenbam, Aheibam, Amom, Ahongbam
+Akuram, Athuram?, Ingudam, Ingkhuibam?, Inglaibam, Inglem, Inabam, Insenbam, Oinam, Karorungbam?, Karam, Kanam, Kakhem?, Kabrambam
+Kadam, Kabaubam, Kangjam, Kolom, Khudeibam, Khunthaibam, Khubam, Khunthem?, Khulem, Khoirom, Khoirishungbam, Khongbantabam, Khutheibam, Ngasepam, Ngangbam, Charungbam, Chandam, Changgamayum, Chikhom, Chingkhubam, Chingkham, Chongtham, Chungkham, Taojam, Taopam, Taomom?
+Taorem, Taibajam?, Taorambam, Taupam, Taurem, Taipojam, Tilem, Tenkhainbam, Terem, Tokpam, Tonkhram, Tonjam, Tongbram, Toukhom, Thaudem, Thanggatshabahanglem?, Thidujam?, Thidom, Thingbaijam, Thongam, Thongcham, Thangjam, Thongbam, Thongnam, Thoidingjam, Thoudem
+Nanabam, Namram, Nabram, Ningthoukapam?, Neprem, Pankhaijam?, Palpubam?, Pallembam, Panujam, Pangeijam, Pangkhaijam, Pangthoijam, Pukhrambam, Pukrem?, Phancham?, Janajam?, Phairenjam, Phairelpam?, Maipham, Maiphaam, Maikhuram, Maiphuram, Maibam, Maimam, Maimom, Mainom
+Mairengbam, Meprem, Meitangkeisangbam, Meinam, Meiphubam, Meiphabam?, Moijam, Mongphijam?, Mongbijam, Mongjam, Moirengbam, Moirengjam, Moiyanglambam, Lamabam, Lakhom, Langlelhannabam?, Langkhombam, Laikhuram, Laikhram, Laipubam, Laishram, Lanpham, Langkham, Langgam, Langdem, Langheibam
+Lamtom, Lambam, Likmabam, Limabam, Thongkhumukcham, Loijayangbam?, Wakhom, Wanggom, Wangyelambam?, Sakaopam, Sagapam, Sanakham, Sansenbam, Soram, Sankham, Samukcham, Samom, Sobam?, Sogaisam, Sinam, Sapam, Sankhom
+Sakapam, Hawaibam, Hanglem, Haobam, Haobijam, Haorongbam, Hauoibam, Haorungbam, Hentakpam, Heikrujam, Howaibam, Yanguyeibam?, Yanglem, Yaikhibam?, Yaithingbam, Yangleimbam?, Yambem, Yentakpam?, Yenthakpam, Yumkham, Yukadum?, Yurembam?
+@Angom 96
+Angom, Akoijam, Akhanbam, Angom, Yumkhaibam, Angomjambam, Achoibam, Apangmayum, Achubam, Ayengbam, Ayenbam, Ikudum?, Ikhoisangbam, Itheisangbam?, Oinam
+Kanam?, Kasnam?, Kambam?, Kaikom, Kaikombam, Kangtham?, Kangshubam?, Kiyam, Keikrambam, Keikrenpam?, Keikombam, Kongbam, Kharibam, Khangenbam, Khachenbam?
+Khanachaobam, Khumongmayum, Khuyumthem, Khutyonthem?, Khekram?, Khoirangbam, Khoipam, Khoimomtabam, Ngamukapam?, Ngarengbam, Ngayenbam, Ngalenbam, Ngalengbam, Chakpram, Chingangbam, Chingshubam, Telem, Thumganbam?, Nakpokhanjabam, Napkhanbam?, Narumbam?, Narungbam, Ningombam, Ningthoubam, Nongmaithem, Posambam Putojam?
+Pungtojam?, Mandingbam, Mangsatam, Mangsatabam, Mangsidam, Mukhom, Mungkhom, Mutkhom, Mophangmayum?, Moiranglaisangbam, Mongsatabam, Langmaithem, Lairellakpam, Leitanthem, Longjam, Longmaithem, Louriyanbam, Wakhom, Wathem, Wanggoibam, Waheibam, Sangombam, Sangam, Sangambam, Sangdonjam, Sabomkeikapam
+Sambanduram, Sangdonjam, Sabom?, Sairem, Sendangmayum, Senjam, Haibam, Haheibam?, Hikhambam?, Hitam, Hidam, Herom, Heiram, Hongmenshumbam?
+@Moirang 100
+Amom, Akaram, Akuram, Akhuibam?, Akhuibam, Aikhom, Ahaibam, Okram, Iurenbam?, Kabajam?, Kanorambam?, Kapajam?, Kumam, Kumabam
+Leillakpam?, Kongkhuram?, Kokham, Kongkham, Koirenjam, Koirenjam, Koilencham?, Khaithellakpam?, Khuirakpam, Khondram, Khoinaijam, Khoiram, Khoipudram?, Ngangkham
+Ngasham, Ngangkhem, Ngangnom, Chakpatabam, Chakpakiyam, Thangjam Mangkhom, Thanggjam, Thokchom, Thongjam, Thongamjam?, Namujam?, Nambujam, Nayengbam, Ningthoukhongjam, Nunglepam, Pukkhulpam?, Putrubam?, Polem, Phaikhom?, Maiphuram, Mairanglambam?, Mairenbam, Mangkhom, Melem, Monkum?, Moirangthem
+Moirangyumkhaibam, Moirangkeithellakpam, Moirangnongthombam, Moirangyangmom?, Moirangthongbam, Moirangmayum, Murangbam, Mungyangjam?, Lamajam, Lambujam?, Lampujam?, Laipujam, Laikhuram, Laichujam?, Laithangbam, Laiphrakpam, Lairellamayum, Laimujam, Laimom?, Limam?, Leyujam?, Leimacham, Leimajam, Leimakhujam, Ludonjam?, Waibam?
+Wainabam, Wakambam?, Wakalpam?, Wareppam, Warembam, Wayelbam?, Wangpijam?, Wangbijam, Wanglembam, Soibam
+Moirangpukhrambam?, Sankhom, Sensam, Hitam, Hanglem Chakpatabam, Toupokcham?, Yaikhom, Ngangnembam?, Ngangchongbam?, Ngangchengbam?
+@KhabaNganba 42
+Aheibam, Thongam, Iwangbam, Konchopam, Konjengbam, Konthoucham, Konthoujam, Konheibam, Khaidem, Khathangbam?, Khumujam, Khudongbam, Khundongbam, Khumukcham, Khundongbam
+Khumukcham, Khuraijam, Thoukhikhum?, Ngakpam, Chengleijam, Tekcham, Thinbam, Thingbam, Thongam, Nongchenbam, Nongjenbam, Phidam, Mahoubam?, Maihoubam, Mantangbam?
+Merimayum, Melangbam?, Wangkoncham, Wakomsangbam?, Wangbajam?, Sanjiram, Sanajiram, Samjetsabam, Sangambam, Haobijam, Hengakpam, Hentakpam
+@Chenglei 62
+Amom, Amom Aheibam, Ingkudam, Ingudam, Konjengbam, Haorokcham, Konthoujam, Meinam, Khubaijam?, Khagokpam, Khoicham, Khuntongbam, Khundongbam, Khoisnam
+Khoirom, Khuriyembam?, Khuraijam, Khuraicham, Tengkhampam?, Ngakhem, Ngathem, Ngamukapam?, Chingakham, Choleipam, Tongbram, Tourangbam, Thouganbam, Thangjam
+Naosekpam, Naoshram, Potsangbam, Keidasoibam?, Maibathiyam?, Maibram, Maibambam?, Mairembam, Moinam, Yumshudum?, Yanggoijam, Langgonjam, Leitam, Leishangthem, Loktongbam, Lousigam, Wairokpam
+Samanoipam?, Sangkhubam, Sarokhaibam, Sarokkhaibam, Sarangthem, Somarem?, Soraisam, Samom, Subaisem?, Haibam, Hairam, Haorokcham, Hosaisam?, Heiram, Heinoibam?, Huiyam, Yumpumbam?
+# Lineages the register says "entered" (changkhiba) another yek:  FROM > TO : sageis
+> Mangang Luwang 13: Ipusangbam, Urikkhinbam, Kongpacham, Khunjam, Naoroibam, Nahakpam, Ngangom, Nongthombam, Yangambam, Laikangbam, Waikhom, Soram, Huirongbam
+> Mangang Khuman 11: Konsam, Khannam, Charoibam, Thanggangsabam, Phairembam, Warepam, Langtem, Lantham, Sapam, Sinam, Soram
+> Mangang Angom 19: Usham, Kongpam, Keisam, Konsam, Khoisnam, Chanam, Nongthombam, Paonam, Phuritsabam, Mayanglambam, Yumkhaibam, Laitonjam, Laisangbam, Sairem, Seram, Soram, Huirem, Hemnam, Heirom
+> Mangang Moirang 11: Usham, Keithellakpam, Konsam, Khwairakpam, Ngangom, Nandeibam, Namoijam, Yumkhaibam, Sarungbam, Puthem, Singkham
+> Mangang KhabaNganba 3: Khannam, Nandeibam, Phijam
+> Mangang Chenglei 10: Konsam, Keisam, Khuriyenbam, Ngathem, Chanam, Khoisnam, Thongkapam, Mayanglambam, Yangambam, Loitam
+> Luwang Mangang 2: Ayekpam, Takhellambam
+> Luwang Khuman 4: Khumukcham, Tourem, Thangjam, Sakokpam
+> Luwang Angom 6: Khoiram, Thangjam, Wanglelbam, Yumlembam, Achoibam, Usham
+> Luwang Moirang 7: Thangjam, Lairenjam, Walenbam?, Asangbam, Usham, Haorongbam, Sithangkham?
+> Luwang KhabaNganba 4: Khumukcham, Chongtham, Ayekpam, Yelangbam
+> Luwang Chenglei 4: Thangjam, Ayekpam, Chongtham, Yelangbam
+> Khuman Mangang 7: Aheibam, Intonbam?, Khoirom, Atom, Phairembam, Soram, Sapam
+> Khuman Luwang 6: Chongtham, Haorongbam, Leishangthem, Thangjam, Nanabam, Sakapam
+> Khuman Angom 16: Oinam, Khongbantabam, Ngasepam, Chongtham, Tilem, Potsangbam, Terem, Thangjam, Kiyam, Khuyokanthem?, Khoirangbam, Thumganbam?, Mukhom, Wangkhem, Sangdonjam, Heiram
+> Khuman Moirang 15: Amom, Asem, Aheibam, Kabrambam, Ngasepam, Chongtham, Pukhranbam?, Pukhrambam, Hauoibam, Phairenjam, Haorongbam, Hawaibam, Akaram, Thangjam, Hanglem
+> Khuman KhabaNganba 6: Aheibam, Kabrambam, Khongbantabam, Chongtham, Sansenbam, Haobijam
+> Khuman Chenglei 8: Akhom, Aheibam, Chongtham, Amom, Khoirom, Chongtham, Thangjam, Samom
+> Angom Khuman 1: Kiyam
+> Angom Moirang 7: Kiyam, Khuyumanthem, Khutyokanthem?, Khoirangbam, Mungkhom, Sangdonjam, Wangkhem
+> Angom KhabaNganba 3: Yanggoijam, Wangkhem, Potsangbam
+> Angom Chenglei 3: Heiram, Thumganbam?, Potsangbam
+> Moirang Mangang 1: Wareppam
+> Moirang Khuman 3: Akaram, Sankhom, Wareppam
+> Moirang Angom 1: Wanglembam
+> Moirang KhabaNganba 3: Elangbam, Kanorambam?, Wangbijam
+> KhabaNganba Luwang 7: Yenglangbam?, Konjengbam, Konthoucham, ILLEGIBLE?, Khuraijam, Langgonjam, Hengakpam
+> KhabaNganba Khuman 2: Khumujam, Hengakpam
+> KhabaNganba Angom 2: Konjengbam, Yelangbam
+> KhabaNganba Moirang 1: Konjengbam
+> KhabaNganba Chenglei 5: Konthoujam, Konjengbam, Yelangbam, Langgonjam, Khuraijam
+> Chenglei Khuman 4: Ingudam, Haibam, Huiyam, Khoirom
+> Chenglei Angom 10: Khagokpam, Tongbram, Tourangbam, Naosekpam, Loktongbam, Sarangthem, Soraisam, Sarokkhaibam, Wairokpam, Khoisnam
+> Chenglei Moirang 2: Leishangthem, Yanggoijam
+> Chenglei KhabaNganba 3: Langgonjam, Soraisam, Khuraijam

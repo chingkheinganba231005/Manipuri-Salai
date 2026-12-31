@@ -21,7 +21,7 @@ I found no earlier published count or test of 1, 4, 5 or 6. The search was not e
 The source is N. Monihar and Leihou Nunghou Shangland, [*Sagei Salai Apoklon*](https://archive.org/details/in.ernet.dli.2015.467297) (2000), read page by page from the scan. It prints a roll of yumnaks for each yek and then lists yumnaks that "entered" (*changkhiba*) another yek.
 
 - 837 roll entries. All seven totals match the book's own numbering: Mangang 256, Khuman 176, Luwang 105, Moirang 100, Angom 96, Chenglei 62, Khaba-Nganba 42.
-- 210 crossings. One name is illegible, which leaves 209.
+- 210 printed crossings, or 209 after removing one that is printed twice. One of the 209 names is illegible, but its two yeks are clear.
 - 147 roll entries are marked as uncertain readings.
 
 Checks on the transcription:

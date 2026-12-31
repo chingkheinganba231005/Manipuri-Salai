@@ -34,7 +34,7 @@ def cls(n):
     if n.endswith("bam"): return "-bam"
     if n.endswith("pam"): return "-pam (other)"
     return "other"
-names=[(n,s) for n,v in home.items() for s in v]; C=sorted({cls(n) for n,_ in names})
+names=[(n,s) for n,v in home.items() for s in sorted(v)]; C=sorted({cls(n) for n,_ in names})
 T=np.zeros((len(C),7),int)
 for n,s in names: T[C.index(cls(n)),S.index(s)]+=1
 E=T.sum(1,keepdims=True)*T.sum(0,keepdims=True)/T.sum(); Z=(T-E)/np.sqrt(E*(1-T.sum(1,keepdims=True)/T.sum())*(1-T.sum(0,keepdims=True)/T.sum()))

@@ -5,6 +5,7 @@ Manipuri kinship (yek salai, sagei, yumnak) studied with graph theory, simulatio
 - **[web/index.html](web/index.html)**: *Yek check*. Type two yumnaks and see every yek each is listed under, whether they share one, what the mother's side adds, and what to ask elders. It works offline, and nothing typed leaves the page.
 - **[docs/FINDINGS.md](docs/FINDINGS.md)**: the findings, how sure each one is, and what did not work.
 - **[docs/REEL_SCRIPT.md](docs/REEL_SCRIPT.md)**: script, shot list and caption for the Instagram reel.
+- **[docs/REEL_SCRIPT_MANIPURI.md](docs/REEL_SCRIPT_MANIPURI.md)**: the same script in Meiteilon (Meetei Mayek). A draft, to be checked by a fluent speaker.
 
 The tool is for information. It reads one book by surname. Sagei elders decide.
 
